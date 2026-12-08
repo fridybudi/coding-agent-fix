@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/fridybudi/coding-agent-fix/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
 
 One-line entry for the make.fun bounty u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b.
+The entrypoint writes entry.txt for the judge.
 
 ## Run it
 
